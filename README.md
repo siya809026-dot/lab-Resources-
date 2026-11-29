@@ -1,7 +1,7 @@
 # QuadBook — Campus Resource Booking System
 
 Capstone project: a full-stack platform where students and faculty book labs, classrooms, halls and equipment, and administrators approve requests, schedule maintenance and read live analytics.
-
+https://quadbook-frontend.vercel.app
 | Layer | Technology |
 |---|---|
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Lucide, Recharts, React Router, Axios, React Hook Form + Zod |
